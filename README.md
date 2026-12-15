@@ -23,7 +23,7 @@ After a random number of clicks the page slowly turns black and ends with the me
 |---|---|---|
 | `poi_frankfurt_points2.geojson` | Points of interest in Frankfurt | OpenStreetMap contributors |
 | `location_areas.geojson` | Location classes 1 to 10 | Wohnlagenverzeichnis, Stadt Frankfurt am Main |
-| `leerstandsmelder.geojson` | Reported vacancies, as of 25 September 2026 | Leerstandsmelder.de |
+| `leerstandsmelder.geojson` | Locations of reported vacancies, as of 25 September 2026 (only the points, without reporter IDs, addresses or comments) | Leerstandsmelder.de |
 | `nettokaltmiete.geojson` | Average net cold rent (EUR/m²), 100 m grid | Zensus 2022, Statistisches Bundesamt |
 
 The base map comes from MapTiler and OpenStreetMap. The scripts we used to prepare the data are not part of this repository.
